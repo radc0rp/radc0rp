@@ -12,6 +12,10 @@ radc0rp believes in fighting these trends head on.
 
 Effective accelerationism (e/acc) has been an abject failure if you believe it was ever about making the world a better place for those of us not part of the privileged capital class. The only thing it has been effective at is continued acceleration of capital into fewer and fewer wallets, paid for by the proles.
 
+Meanwhile, the reactionary left and liberal class seems bound and determined to abandon technological progress entirely, embracing a sort of neo-Luddism that excuses the use of iPhones and Teslas but eschews LLM's of all varieties regardless of their potential usage in improving the material conditions of their fellow man.
+
+We believe in what shouldn't be a radical alternative: the use of technological accelerationism to better the lives of the people around us as a whole. We believe in the potential of technology to rapidly extend the human lifespan into the future, eradicate disease, improve the information ecosystem, secure our critical infrastructure and serve as the means of combatting violent extremism, authoritarianism and oppression.
+
 <!--
 **radc0rp/radc0rp** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
