@@ -16,6 +16,12 @@ Meanwhile, the reactionary left and liberal class seems bound and determined to 
 
 We believe in what shouldn't be a radical alternative: the use of technological accelerationism to better the lives of the people around us as a whole. We believe in the potential of technology to rapidly extend the human lifespan into the future, eradicate disease, improve the information ecosystem, secure our critical infrastructure and serve as the means of combatting violent extremism, authoritarianism and oppression.
 
+## the radc0rp way
+
+Through open source software development, transparent R&D, entrepreneurship in ethical, for-profit technology development and an explicitly pro-humanist, anti-fascist and anti-authoritarian philosophy, radc0rp will serve as an inspiration for similar groups to take up similar banners, an inspiration for technologists, software and hardware developers and futurists to embrace an optimistic, libertarian future and a developer of materially useful systems and capital to combat anti-humanist groups across the globe.
+
+You can find out more on [our site](https://radc0rp.com), or watch this repository for new drops.
+
 <!--
 **radc0rp/radc0rp** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
